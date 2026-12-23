@@ -6,6 +6,12 @@ DiskInspector opens, explores and edits disk and tape images from 8-bit and 16-b
 
 Free 15-day trial with all features. The interface is available in English and French.
 
+## Screenshots
+
+<img width="1160" height="717" alt="image" src="https://github.com/user-attachments/assets/fdab6c04-eb07-46c1-bc54-2b46fd718a31" />
+
+<img width="1157" height="808" alt="image" src="https://github.com/user-attachments/assets/7a6ed934-93eb-4f4b-9481-c780acc9975f" />
+
 ## Supported machines
 
 | Machine | Formats |
